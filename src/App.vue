@@ -2,6 +2,7 @@
 import NavBar from './components/NavBar.vue'
 import Carrusel from './components/Carrusel.vue'
 import Carta from './components/Carta.vue'
+import Horario from './components/Horario.vue'
 </script>
 
 <template>
@@ -9,5 +10,6 @@ import Carta from './components/Carta.vue'
   <main>
     <Carrusel />
     <Carta />
+    <Horario />
   </main>
 </template>
